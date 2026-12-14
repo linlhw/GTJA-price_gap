@@ -7,11 +7,11 @@
 
 </head>
 <body>
-    <div id="b5ba17e742554d02af241bf5b771a092" class="chart-container" style="width:900px; height:500px;"></div>
+    <div id="9bb354e0b3c1485c8baa7b404fca8be7" class="chart-container" style="width:900px; height:500px;"></div>
     <script>
-        var chart_b5ba17e742554d02af241bf5b771a092 = echarts.init(
-            document.getElementById('b5ba17e742554d02af241bf5b771a092'), 'white', {renderer: 'canvas'});
-        var option_b5ba17e742554d02af241bf5b771a092 = {
+        var chart_9bb354e0b3c1485c8baa7b404fca8be7 = echarts.init(
+            document.getElementById('9bb354e0b3c1485c8baa7b404fca8be7'), 'white', {renderer: 'canvas'});
+        var option_9bb354e0b3c1485c8baa7b404fca8be7 = {
     "animation": true,
     "animationThreshold": 2000,
     "animationDuration": 1000,
@@ -319,6 +319,36 @@
         },
         {
             "type": "scatter",
+            "name": "AL2701",
+            "symbolSize": 10,
+            "data": [],
+            "label": {
+                "show": true,
+                "position": "top",
+                "margin": 8,
+                "formatter": function(params){return params.value[2];}
+            },
+            "tooltip": {
+                "show": true,
+                "trigger": "item",
+                "triggerOn": "mousemove|click",
+                "axisPointer": {
+                    "type": "line"
+                },
+                "showContent": true,
+                "alwaysShowContent": false,
+                "showDelay": 0,
+                "hideDelay": 100,
+                "formatter": function(params){return params.value[2]+ ' : ' +params.value[1];},
+                "textStyle": {
+                    "fontSize": 14
+                },
+                "borderWidth": 0,
+                "padding": 5
+            }
+        },
+        {
+            "type": "scatter",
             "name": "AL2612",
             "symbolSize": 10,
             "data": [
@@ -416,6 +446,11 @@
                     0.4544938075218725,
                     455.0,
                     "12-11"
+                ],
+                [
+                    0.2910224528777886,
+                    295.0,
+                    "12-14"
                 ]
             ],
             "label": {
@@ -2558,142 +2593,6 @@
                 "borderWidth": 0,
                 "padding": 5
             }
-        },
-        {
-            "type": "scatter",
-            "name": "AL2507",
-            "symbolSize": 10,
-            "data": [
-                [
-                    16.73007383487226,
-                    175.0,
-                    "06-17"
-                ],
-                [
-                    17.52050879452393,
-                    180.0,
-                    "06-18"
-                ],
-                [
-                    16.317784094075684,
-                    120.0,
-                    "06-19"
-                ],
-                [
-                    16.038940718574587,
-                    95.0,
-                    "06-20"
-                ],
-                [
-                    15.178947585808103,
-                    100.0,
-                    "06-23"
-                ],
-                [
-                    13.944310505853478,
-                    85.0,
-                    "06-24"
-                ],
-                [
-                    12.586389320366493,
-                    90.0,
-                    "06-25"
-                ],
-                [
-                    11.091231425972147,
-                    165.0,
-                    "06-26"
-                ],
-                [
-                    11.898953184065135,
-                    200.0,
-                    "06-27"
-                ],
-                [
-                    10.540723981900452,
-                    150.0,
-                    "06-30"
-                ],
-                [
-                    9.450836820083682,
-                    165.0,
-                    "07-01"
-                ],
-                [
-                    8.601876581388812,
-                    215.0,
-                    "07-02"
-                ],
-                [
-                    7.956435573486216,
-                    190.0,
-                    "07-03"
-                ],
-                [
-                    5.324152267117059,
-                    180.0,
-                    "07-04"
-                ],
-                [
-                    3.793042789920401,
-                    205.0,
-                    "07-07"
-                ],
-                [
-                    3.1222203397009616,
-                    175.0,
-                    "07-08"
-                ],
-                [
-                    2.648584215149107,
-                    185.0,
-                    "07-09"
-                ],
-                [
-                    2.0111899290638426,
-                    180.0,
-                    "07-10"
-                ],
-                [
-                    1.4789342054636399,
-                    140.0,
-                    "07-11"
-                ],
-                [
-                    0.9727536124215297,
-                    70.0,
-                    "07-14"
-                ],
-                [
-                    0.5900211949361288,
-                    25.0,
-                    "07-15"
-                ]
-            ],
-            "label": {
-                "show": true,
-                "position": "top",
-                "margin": 8,
-                "formatter": function(params){return params.value[2];}
-            },
-            "tooltip": {
-                "show": true,
-                "trigger": "item",
-                "triggerOn": "mousemove|click",
-                "axisPointer": {
-                    "type": "line"
-                },
-                "showContent": true,
-                "alwaysShowContent": false,
-                "showDelay": 0,
-                "hideDelay": 100,
-                "formatter": function(params){return params.value[2]+ ' : ' +params.value[1];},
-                "textStyle": {
-                    "fontSize": 14
-                },
-                "borderWidth": 0,
-                "padding": 5
-            }
         }
     ],
     "legend": [
@@ -2702,6 +2601,7 @@
                 "high",
                 "mid",
                 "low",
+                "AL2701",
                 "AL2612",
                 "AL2611",
                 "AL2610",
@@ -2718,14 +2618,14 @@
                 "AL2511",
                 "AL2510",
                 "AL2509",
-                "AL2508",
-                "AL2507"
+                "AL2508"
             ],
             "selected": {
                 "high": true,
                 "mid": true,
                 "low": true,
-                "AL2612": true,
+                "AL2701": true,
+                "AL2612": false,
                 "AL2611": false,
                 "AL2610": false,
                 "AL2609": false,
@@ -2741,8 +2641,7 @@
                 "AL2511": false,
                 "AL2510": false,
                 "AL2509": false,
-                "AL2508": false,
-                "AL2507": false
+                "AL2508": false
             },
             "show": true,
             "padding": 5,
@@ -2901,7 +2800,7 @@
         }
     }
 };
-        chart_b5ba17e742554d02af241bf5b771a092.setOption(option_b5ba17e742554d02af241bf5b771a092);
+        chart_9bb354e0b3c1485c8baa7b404fca8be7.setOption(option_9bb354e0b3c1485c8baa7b404fca8be7);
     </script>
 </body>
 </html>
